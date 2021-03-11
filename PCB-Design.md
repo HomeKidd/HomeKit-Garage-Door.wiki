@@ -11,7 +11,7 @@ Since these projects are involve some **soldering** I highly recommend to buy a 
 [Soldering Station 2](https://s.click.aliexpress.com/e/_dVWOGmN)<br/>
 [Hot Air Soldering Gun](https://s.click.aliexpress.com/e/_dSfhnwg)<br/>
 
-**You can order the PCB from [here](https://www.pcbway.com/project/shareproject/ESP8266_HomeKit_Dehumidifier_prototype_PCB.html)!**
+**You can order the PCB from [here](https://www.pcbway.com/project/shareproject/Apple_HomeKit_ESP8266_Garage_Door_Opener.html)!**
 
 ### Parts needed
 
@@ -46,28 +46,30 @@ Since these projects are involve some **soldering** I highly recommend to buy a 
 
 |  Prefix |     Value     |    Package    |
 |  -------------  |  -------------  |  -------------  |
-|  R1,R2,R3,R7,R9,R10  |  10K Ω   |  SMD 0805   |
-|  R4, R8   |  1K Ω   |  SMD 0805   |
-|  R5,R6   |  56 Ω   |  SMD 0805   |
+|  R1,R2,R3,R4,R8  |  10K Ω   |  SMD 0805   |
+|  R5   |  4.7K Ω   |  SMD 0805   |
+|  R6   |  1K Ω   |  SMD 0805   |
+|  R7   |  56 Ω   |  SMD 0805   |
+|  R9   |  220K Ω   |  SMD 0805   |
+|  R10   |  100K Ω   |  SMD 0805   |
 |  C1   |  50V 100uF   |  SMD 10x10   |
 |  C2   |  6.3V 330uF   |  SMD 6x7   |
-|  C3   | 100nF   |  SMD 0805   |
+|  C3,C5,C6,C7,C8,C9     | 100nF   |  SMD 0805   |
 |  C4   |  10uF   |  SMD 0805   |
-|  C5   | 100nF   |  SMD 0805   |
-|  C6   | 1uF   |  SMD 0805   |
 |  U1   |  LM2575S-5.0   |  TO263-5   |
 |  U2   |  AMS1117-3.3   |  SOT223   |
-|  D1   |  1N5819   |  SOD123F   |
-|  D2   |  1N4007   |  SOD123F   |
-|  D3   |  1N4007   |  SOD123F   |
+|  D1   |  1N5819/SS14   |  SMA L4.4 W2.6   |
+|  D2   |  SS14   |  SOD123F   |
+|  D3   |  DB207S   |  DBS L8.4 W6.4|
+|  D4,D5,D6   |  1N4148   |  SOD123F   |
 |  L1   |  330uH   |  CDRH74NP inductor   |
-|  Q1,Q3   |  2N3904   |  SOT23-3   |
-|  Q2,Q4   |  IRF540N   |  TO263-2   |
-|  Button   |  Tactile Button   |  THT 6x6x7mm   |
-|  Serial   |  2.54mm 4P header   | (optional)   |
-|  Tank   |  3mm LED RED   | 3mm nylon spacer needed   |
-|  Status   |  3mm LED White/Green   | 3mm nylon spacer needed   |
-|  FAN   |  -   | JST-XH2.54-2P |
-|  SHT3X   |  -   | JST-XH2.54-4P |
-|  POWER   |  -   | JST-XH2.54-5P |
-|  TEC   |  -   | VH3.96-2P |
+|  Q1   |  2N3904   |  SOT23-3   |
+|  K1   |  G5V-1-DC5   |  relay   |
+|  PWR,SW   |  DB2ER-5.08-2P  |  5.08mm 2P terminal    |
+|  S1,S2,OBS   |  WJ15EDGRC 3.5 2P  |  3.5mm 2P terminal    |
+| TEMP1 | PJ-218A | 2.5mm jack connector |
+|  RESET   |  Tactile Button   |  THT 6x6x5mm right angle  |
+|  DEBUG   |  2.54mm 4P header   | (optional)   |
+|  STATUS   |  3mm LED RED   | 3mm nylon spacer needed   |
+|  ESP1   |  ESP12E/F or ESP07S   | -   |
+
