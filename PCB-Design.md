@@ -11,7 +11,7 @@ Since these projects are involve some **soldering** I highly recommend to buy a 
 [Soldering Station 2](https://s.click.aliexpress.com/e/_dVWOGmN)<br/>
 [Hot Air Soldering Gun](https://s.click.aliexpress.com/e/_dSfhnwg)<br/>
 
-**You can order the PCB from [here](https://www.pcbway.com/project/shareproject/Apple_HomeKit_ESP8266_Garage_Door_Opener.html)!**
+# **You can order the PCB from [here](https://www.pcbway.com/project/shareproject/Apple_HomeKit_ESP8266_Garage_Door_Opener.html)!**
 
 ### Parts needed
 
