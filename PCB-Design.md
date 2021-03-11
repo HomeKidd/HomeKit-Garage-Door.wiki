@@ -36,9 +36,9 @@ Since these projects are involve some **soldering** I highly recommend to buy a 
 [ESP07S](https://s.click.aliexpress.com/e/_9Gw3eJ)<br/>
 
 
-[Sonoff DS18B20](https://s.click.aliexpress.com/e/_A4o5Xp)<br/>
+[Sonoff DS18B20](https://s.click.aliexpress.com/e/_9xLUvq)<br/>
 [BMD60001  80x50x19mm enclosure](https://s.click.aliexpress.com/e/_AkoJXD)<br/>
-[Door Sensor NC - 2pcs](http://s.click.aliexpress.com/e/CtE47VyU)<br/>
+[Door Sensor NC - 2pcs](https://s.click.aliexpress.com/e/_9vdBmG)<br/>
 [12V Power Supply v1](https://s.click.aliexpress.com/e/_9QbN5K)<br/>
 [12V Power Supply v2](https://s.click.aliexpress.com/e/_A962x6)<br/>
 [IPEX/SMA 2.4/5Ghz antenna](https://s.click.aliexpress.com/e/_AP5p24)<br/>
